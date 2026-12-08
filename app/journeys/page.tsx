@@ -57,13 +57,6 @@ export default function Journeys() {
             ),
           )}
         </div>
-        <div className="mt-10 flex flex-wrap items-center gap-10 text-base">
-          <p className="caps text-subtle">How to read the map</p>
-          <span className="flex items-center gap-2.5"><span className="h-3.5 w-3.5 rounded-full border-2 border-paper bg-red ring-1 ring-red" /> The traveller</span>
-          <span className="flex items-center gap-2.5"><span className="h-3.5 w-3.5 rounded-full bg-aqua" /> Stages they pass through</span>
-          <span className="flex items-center gap-2.5"><span className="h-3.5 w-3.5 rounded-full bg-ink" /> Click a zone to jump to it</span>
-          <span className="flex items-center gap-2.5"><span className="h-3.5 w-3.5 rounded-full bg-line-strong" /> Hide the map for more room</span>
-        </div>
         <StoryNav />
       </main>
     </div>

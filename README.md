@@ -33,11 +33,10 @@ Open http://localhost:3000. Use the left/right arrow keys to walk through the st
 | `/challenge` | The challenge |
 | `/journeys` | Two journeys. "Explore the journey" opens the lightbox (`/journeys?explore=1`, optionally `&stage=security`) |
 | `/themes`, `/themes/[id]` | Five themes, and a theme lens for each of the four passenger themes |
-| `/opportunities` | Moments that matter and opportunity areas |
 
 Inside the lightbox: click a map zone (or rail stop) to scroll the timeline to that stage; filter by theme or stage; open a card for the idea card (research + suggested solution, with a pager); "Watch the solution" plays the concept film full-bleed with chapters. Hide/show the map, expand to full screen, Escape or × to close.
 
-Story order (Previous/Next and arrow keys): cover → challenge → two journeys → themes → opportunities.
+Story order (Previous/Next and arrow keys): cover → challenge → two journeys → themes.
 
 ## Editing content
 
