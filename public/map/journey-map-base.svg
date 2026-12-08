@@ -1,0 +1,130 @@
+<svg width="750" height="1080" viewBox="0 0 750 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Base illustration exported from Figma ("Journey map"), with interactive layers removed.
+     Stages, route, stops, traveller and labels are drawn by components/JourneyMap.tsx on top of this. -->
+<rect width="750" height="1080" fill="#00172D"/>
+<!-- apron taxiways -->
+<path opacity="0.22" d="M285 45V408.75M615 45V408.75" stroke-width="1.125" stroke-linecap="round" stroke="#A2B3C9"/>
+<path opacity="0.25" d="M255 411H645" stroke-width="1.125" stroke-dasharray="4.5 6" stroke="#A2B3C9"/>
+<!-- zone dividers -->
+<g stroke="#A2B3C9" stroke-width="1.125" stroke-dasharray="4.5 6">
+  <path opacity="0.3" d="M22.5 862.5H727.5"/>
+  <path opacity="0.3" d="M22.5 686.25H727.5"/>
+  <path opacity="0.55" d="M22.5 577.5H727.5"/>
+  <path opacity="0.3" d="M22.5 423.75H727.5"/>
+</g>
+<!-- arrivals road loop -->
+<path d="M330 1080V937.5C330 896.25 356.25 877.5 397.5 877.5H502.5C543.75 877.5 570 896.25 570 937.5V1080" stroke-width="22.5" stroke-linejoin="round" stroke="#A2B3C9"/>
+<path d="M330 1080V937.5C330 896.25 356.25 877.5 397.5 877.5H502.5C543.75 877.5 570 896.25 570 937.5V1080" stroke-width="19.5" stroke-linejoin="round" stroke="#F6F7F9"/>
+<path d="M330 1080V937.5C330 896.25 356.25 877.5 397.5 877.5H502.5C543.75 877.5 570 896.25 570 937.5V1080" stroke-width="1.5" stroke-dasharray="10.5 9" stroke="#A2B3C9"/>
+<!-- car park -->
+<rect x="359.25" y="914.25" width="181.5" height="148.5" rx="2.25" fill="#F6F7F9" stroke-width="1.5" stroke="#E1E6EE"/>
+<rect x="369.75" y="924.75" width="160.5" height="127.5" rx="0.75" fill="#E1E6EE" stroke-width="1.5" stroke="#A2B3C9"/>
+<path d="M369 940.5H411M489 940.5H531M369 957H411M489 957H531M369 973.5H411M489 973.5H531M369 990H411M489 990H531M369 1006.5H411M489 1006.5H531M369 1023H411M489 1023H531M411 924V1053M489 924V1053" stroke-width="1.125" stroke-linecap="round" stroke="#A2B3C9"/>
+<rect x="375" y="927.75" width="27" height="9" rx="2.25" fill="white"/>
+<rect x="375" y="960.75" width="27" height="9" rx="2.25" fill="#A2B3C9"/>
+<rect x="375" y="977.25" width="27" height="9" rx="2.25" fill="#4AB9D3"/>
+<rect x="375" y="1010.25" width="27" height="9" rx="2.25" fill="#64778A"/>
+<rect x="496.5" y="944.25" width="27" height="9" rx="2.25" fill="white"/>
+<rect x="496.5" y="960.75" width="27" height="9" rx="2.25" fill="#A2B3C9"/>
+<rect x="496.5" y="993.75" width="27" height="9" rx="2.25" fill="#4AB9D3"/>
+<rect x="496.5" y="1026.75" width="27" height="9" rx="2.25" fill="#64778A"/>
+<!-- vehicles on the road -->
+<rect x="321.375" y="989.625" width="8.25" height="15.75" rx="1.875" fill="white" stroke-width="0.75" stroke="#00172D"/>
+<rect x="570.375" y="952.125" width="8.25" height="15.75" rx="1.875" fill="#A2B3C9" stroke-width="0.75" stroke="#00172D"/>
+<rect x="439.125" y="868.875" width="21.75" height="8.25" rx="1.875" fill="#4AB9D3" stroke-width="0.75" stroke="#00172D"/>
+<rect x="382.125" y="868.875" width="15.75" height="8.25" rx="1.875" fill="#64778A" stroke-width="0.75" stroke="#00172D"/>
+<!-- rail line and station -->
+<path d="M606 1209V969M616.5 1209V969" stroke-width="1.5" stroke="#A2B3C9"/>
+<path opacity="0.6" d="M611.25 1209V969" stroke-width="9" stroke-dasharray="1.5 7.4" stroke="#A2B3C9"/>
+<rect x="588" y="909.75" width="46.5" height="66" rx="2.25" fill="#F6F7F9" stroke-width="1.5" stroke="#E1E6EE"/>
+<rect x="595.312" y="918.562" width="31.875" height="48.375" rx="0.9375" fill="#E1E6EE" stroke-width="1.125" stroke="#A2B3C9"/>
+<rect x="607.125" y="1014.38" width="8.25" height="51.75" rx="4.125" fill="#4AB9D3" stroke-width="0.75" stroke="#00172D"/>
+<rect x="580.5" y="935.25" width="7.5" height="15" fill="#F6F7F9" stroke-width="1.5" stroke="#E1E6EE"/>
+<!-- connector from car park to terminal -->
+<rect x="438.75" y="822.75" width="22.5" height="91.5" fill="#F6F7F9" stroke-width="1.5" stroke="#E1E6EE"/>
+<!-- terminal building -->
+<rect x="255.75" y="432" width="388.5" height="392.25" rx="3.75" fill="#F6F7F9" stroke-width="1.5" stroke="#E1E6EE"/>
+<path d="M255 577.5H645" stroke-width="1.5" stroke="#A2B3C9"/>
+<rect x="270.562" y="825.562" width="358.875" height="7.875" rx="0.9375" fill="#E1E6EE" stroke-width="1.125" stroke="#A2B3C9"/>
+<!-- departures hall: check-in islands -->
+<g stroke="#A2B3C9">
+  <rect x="285.75" y="711.75" width="67.5" height="87" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="296.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="314.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="332.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <path d="M292.5 784.5H346.5" stroke-width="2.25" stroke-linecap="round"/>
+  <rect x="362.25" y="711.75" width="67.5" height="87" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="372.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="390.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="408.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <path d="M369 784.5H423" stroke-width="2.25" stroke-linecap="round"/>
+  <rect x="471.75" y="711.75" width="67.5" height="87" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="482.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="500.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="518.062" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <path d="M478.5 784.5H532.5" stroke-width="2.25" stroke-linecap="round"/>
+  <rect x="548.25" y="711.75" width="67.5" height="87" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="558.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="576.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="594.562" y="722.062" width="9.375" height="46.875" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <path d="M555 784.5H609" stroke-width="2.25" stroke-linecap="round"/>
+</g>
+<!-- security: lanes -->
+<g stroke="#A2B3C9">
+  <rect x="285.75" y="593.25" width="328.5" height="79.5" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="300.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="327.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="354.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="381.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="408.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="480.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="507.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="534.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="561.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <rect x="588.562" y="603.562" width="9.375" height="45.375" rx="4.6875" fill="#F6F7F9" stroke-width="1.125"/>
+  <path d="M285 658.5H615" stroke-width="1.5"/>
+</g>
+<!-- airside: retail, lounge, food court -->
+<g stroke="#A2B3C9" stroke-width="1.125">
+  <rect x="285.75" y="444.75" width="328.5" height="118.5" rx="1.5" fill="#E1E6EE" stroke-width="1.5"/>
+  <rect x="297.562" y="455.062" width="58.875" height="45.375" rx="0.9375" fill="#F6F7F9"/>
+  <rect x="363.562" y="455.062" width="58.875" height="45.375" rx="0.9375" fill="#F6F7F9"/>
+  <rect x="476.062" y="455.062" width="58.875" height="45.375" rx="0.9375" fill="#F6F7F9"/>
+  <rect x="542.062" y="455.062" width="58.875" height="45.375" rx="0.9375" fill="#F6F7F9"/>
+  <rect x="297.562" y="510.562" width="124.875" height="42.375" rx="0.9375" fill="#F6F7F9"/>
+  <rect x="476.062" y="510.562" width="124.875" height="42.375" rx="0.9375" fill="#F6F7F9"/>
+</g>
+<g fill="#E1E6EE">
+  <circle cx="310.5" cy="531.75" r="4.5"/><circle cx="335.25" cy="531.75" r="4.5"/><circle cx="360" cy="531.75" r="4.5"/><circle cx="384.75" cy="531.75" r="4.5"/><circle cx="409.5" cy="531.75" r="4.5"/>
+  <circle cx="489" cy="531.75" r="4.5"/><circle cx="513.75" cy="531.75" r="4.5"/><circle cx="538.5" cy="531.75" r="4.5"/><circle cx="563.25" cy="531.75" r="4.5"/><circle cx="588" cy="531.75" r="4.5"/>
+</g>
+<!-- pier and T-head -->
+<path d="M450 431.25V150M337.5 150H562.5" stroke-width="34.5" stroke-linecap="square" stroke-linejoin="round" stroke="#E1E6EE"/>
+<path d="M450 431.25V150M337.5 150H562.5" stroke-width="31.5" stroke-linecap="square" stroke-linejoin="round" stroke="#F6F7F9"/>
+<path d="M450 431.25V150M337.5 150H562.5" stroke-width="1.5" stroke-linejoin="round" stroke="#A2B3C9"/>
+<!-- gate bridges -->
+<path d="M467.25 360H496.5V348M432.75 360H403.5V348M467.25 285H496.5V273M432.75 285H403.5V273M467.25 210H496.5V198M432.75 210H403.5V198M352.5 132.75V105H364.5M547.5 132.75V105H535.5M450 132.75V105" stroke-width="6.75" stroke-linecap="round" stroke-linejoin="round" stroke="#E1E6EE"/>
+<!-- apron vehicles -->
+<rect opacity="0.8" x="517.5" y="382.5" width="7.5" height="12" rx="1.5" fill="white"/>
+<rect opacity="0.8" x="378.75" y="307.5" width="7.5" height="12" rx="1.5" fill="#A2B3C9"/>
+<rect opacity="0.8" x="517.5" y="232.5" width="7.5" height="12" rx="1.5" fill="white"/>
+<rect opacity="0.8" x="570" y="127.5" width="7.5" height="12" rx="1.5" fill="#A2B3C9"/>
+<rect opacity="0.8" x="330" y="180" width="7.5" height="12" rx="1.5" fill="white"/>
+<!-- aircraft, parked nose-in -->
+<g fill="white" fill-opacity="0.1">
+<path d="M559.818 358.23C559.85 361.267 554.798 362.332 549.736 362.385L539.611 362.491L527.663 381.855L522.601 381.908L529.487 362.597L516.314 361.722L511.326 368.862L508.289 368.894L511.22 358.738L508.077 348.645L511.115 348.614L516.251 355.648L529.402 354.498L522.114 335.335L527.176 335.282L539.527 354.392L549.651 354.286C554.713 354.233 559.786 355.192 559.818 358.23Z"/>
+<path d="M340.182 358.77C340.15 355.733 345.202 354.668 350.264 354.615L360.389 354.509L372.337 335.145L377.399 335.092L370.513 354.403L383.686 355.278L388.674 348.138L391.711 348.106L388.78 358.262L391.923 368.355L388.885 368.386L383.749 361.352L370.598 362.502L377.886 381.665L372.824 381.718L360.473 362.608L350.349 362.714C345.287 362.767 340.214 361.808 340.182 358.77Z"/>
+<path d="M559.818 283.23C559.85 286.267 554.798 287.332 549.736 287.385L539.611 287.491L527.663 306.855L522.601 306.908L529.487 287.597L516.314 286.722L511.326 293.862L508.289 293.894L511.22 283.738L508.077 273.645L511.115 273.614L516.251 280.648L529.402 279.498L522.114 260.335L527.176 260.282L539.527 279.392L549.651 279.286C554.713 279.233 559.786 280.192 559.818 283.23Z"/>
+<path d="M340.182 283.77C340.15 280.733 345.202 279.668 350.264 279.615L360.389 279.509L372.337 260.145L377.399 260.092L370.513 279.403L383.686 280.278L388.674 273.138L391.711 273.106L388.78 283.262L391.923 293.355L388.885 293.386L383.749 286.352L370.598 287.502L377.886 306.665L372.824 306.718L360.473 287.608L350.349 287.714C345.287 287.767 340.214 286.808 340.182 283.77Z"/>
+<path d="M559.818 208.23C559.85 211.267 554.798 212.332 549.736 212.385L539.611 212.491L527.663 231.855L522.601 231.908L529.487 212.597L516.314 211.722L511.326 218.862L508.289 218.894L511.22 208.738L508.077 198.645L511.115 198.614L516.251 205.648L529.402 204.498L522.114 185.335L527.176 185.282L539.527 204.392L549.651 204.286C554.713 204.233 559.786 205.192 559.818 208.23Z"/>
+<path d="M340.182 208.77C340.15 205.733 345.202 204.668 350.264 204.615L360.389 204.509L372.337 185.145L377.399 185.092L370.513 204.403L383.686 205.278L388.674 198.138L391.711 198.106L388.78 208.262L391.923 218.355L388.885 218.386L383.749 211.352L370.598 212.502L377.886 231.665L372.824 231.718L360.473 212.608L350.349 212.714C345.287 212.767 340.214 211.808 340.182 208.77Z"/>
+<path d="M364.23 47.6822C367.267 47.6504 368.332 52.702 368.385 57.7642L368.491 67.8887L387.855 79.8368L387.908 84.899L368.597 78.0131L367.722 91.1855L374.862 96.1736L374.894 99.2109L364.738 96.2795L354.645 99.4228L354.614 96.3854L361.648 91.2491L360.498 78.0979L341.335 85.3862L341.282 80.324L360.392 67.9734L360.286 57.849C360.233 52.7868 361.192 47.7139 364.23 47.6822Z"/>
+<path d="M535.23 47.6822C538.267 47.6504 539.332 52.702 539.385 57.7642L539.491 67.8887L558.855 79.8368L558.908 84.899L539.597 78.0131L538.722 91.1855L545.862 96.1736L545.894 99.2109L535.738 96.2795L525.645 99.4228L525.614 96.3854L532.648 91.2491L531.498 78.0979L512.335 85.3862L512.282 80.324L531.392 67.9734L531.286 57.849C531.233 52.7868 532.192 47.7139 535.23 47.6822Z"/>
+<path d="M449.73 47.6822C452.767 47.6504 453.832 52.702 453.885 57.7642L453.991 67.8887L473.355 79.8368L473.408 84.899L454.097 78.0131L453.222 91.1855L460.362 96.1736L460.394 99.2109L450.238 96.2795L440.145 99.4228L440.114 96.3854L447.148 91.2491L445.998 78.0979L426.835 85.3862L426.782 80.324L445.892 67.9734L445.786 57.849C445.733 52.7868 446.692 47.7139 449.73 47.6822Z"/>
+</g>
+<!-- landside / airside tags -->
+<g fill="#A2B3C9" opacity="0.6" font-family="Menlo, monospace" font-size="8.5" letter-spacing="0.7" text-anchor="end">
+  <text x="728" y="565">AIRSIDE ↑</text>
+  <text x="728" y="593">LANDSIDE ↓</text>
+</g>
+</svg>

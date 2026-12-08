@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/*
+ * PA Consulting design system tokens (from PA's design system tokens.json).
+ * Hex values come from sampled swatches: check against PA's brand portal before client use.
+ *
+ * Fonts: Aeonik Pro (display + body here) and Aeonik Fono (labels) are licensed.
+ * Drop the licensed web font files into /public/fonts and uncomment the @font-face rules.
+ * Until then the stacks fall back to Aptos, then Arial, as the design system specifies.
+ */
+/*
+@font-face { font-family: "Aeonik Pro"; src: url("/fonts/AeonikPro-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Aeonik Pro"; src: url("/fonts/AeonikPro-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Aeonik Fono"; src: url("/fonts/AeonikFono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+*/
+
+:root {
+  --pa-ink: #00172d;
+  --pa-ink-muted: #4a5a6b;
+  --pa-ink-subtle: #64778a;
+  --pa-red: #f62b44;
+  --pa-red-hover: #d81c34;
+  --pa-aqua: #4ab9d3;
+  --pa-paper: #ffffff;
+  --pa-paper-off: #f6f7f9;
+  --pa-grey-wash: #f9fafc;
+  --pa-line: #e1e6ee;
+  --pa-line-strong: #a2b3c9;
+  --pa-grey-04: #2e3f52;
+
+  --theme-uncertainty: #f3809e;
+  --theme-wayfinding: #6cbd3a;
+  --theme-information: #4ab9d3;
+  --theme-amenity: #ffc000;
+  --theme-operations: #a2b3c9;
+
+  --font-display: "Aeonik Pro", "Aptos", "Arial", sans-serif;
+  --font-label: "Aeonik Fono", "Aptos", "Menlo", monospace;
+
+  --shadow-md: 0 8px 24px rgba(0, 23, 45, 0.1);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@theme inline {
+  --color-ink: var(--pa-ink);
+  --color-muted: var(--pa-ink-muted);
+  --color-subtle: var(--pa-ink-subtle);
+  --color-red: var(--pa-red);
+  --color-aqua: var(--pa-aqua);
+  --color-paper: var(--pa-paper);
+  --color-off: var(--pa-paper-off);
+  --color-wash: var(--pa-grey-wash);
+  --color-line: var(--pa-line);
+  --color-line-strong: var(--pa-line-strong);
+  --font-sans: var(--font-display);
+  --font-mono: var(--font-label);
+  --shadow-card: var(--shadow-md);
+}
+
+html,
+body {
+  background: var(--pa-paper-off);
+  color: var(--pa-ink);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Uppercase mono eyebrow / label, as in the PA "caps" style (+0.08em). */
+.caps {
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}

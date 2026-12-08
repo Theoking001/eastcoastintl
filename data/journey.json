@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "title": "Delayed, not in the dark.",
+    "strapline": "Departure disruption at East Coast Intl.",
+    "eyebrow": "East Coast Intl.  ·  Customer experience exploration",
+    "footer": "A collaborative thought piece  ·  PA Digital Experience  ·  Confidential"
+  },
+  "intro": {
+    "lead": "How communication and digital tools can help passengers feel informed, reassured and confident when a departure doesn’t go to plan.",
+    "challenge": "How might we strengthen passenger trust by helping travellers feel informed, reassured and confident during disruption?",
+    "why": [
+      {
+        "eyebrow": "Why this focus",
+        "title": "It’s the not knowing.",
+        "body": "Passenger feedback suggests frustration stems less from the disruption itself than from uncertainty and a lack of timely, relevant information while it unfolds.",
+        "dark": true
+      },
+      {
+        "eyebrow": "Why it matters",
+        "title": "$20.22 more",
+        "body": "Passengers who rate their airport experience “perfect” spend an average of $47.60 in the terminal, $20.22 more than those who rate it “just OK”. Source: J.D. Power, 2026.",
+        "dark": false
+      },
+      {
+        "eyebrow": "What this is",
+        "title": "A thought piece, not an audit.",
+        "body": "An informal, collaborative exploration of the disrupted passenger journey, shared as thought starters and opportunity areas rather than a scorecard.",
+        "dark": false
+      }
+    ],
+    "journeys": [
+      {
+        "id": "departures",
+        "number": "01",
+        "title": "Delayed departures",
+        "body": "From learning about the delay to boarding, rebooking or making other arrangements: following one traveller from kerb to gate.",
+        "stages": ["Ground transport", "Departures hall", "Security", "Airside", "Gate"],
+        "locked": false
+      },
+      {
+        "id": "arrivals",
+        "number": "02",
+        "title": "Delayed arrivals",
+        "body": "From learning the flight will land late to deplaning, baggage reclaim and getting on with the onward journey.",
+        "stages": ["Deplaning", "Passport and customs", "Baggage reclaim", "Onward journey"],
+        "locked": true
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "ground-transport",
+      "number": 1,
+      "name": "Ground transport",
+      "caption": "Car, taxi, rail and bus",
+      "moments": ["m03"],
+      "stop": { "x": 450, "y": 990 },
+      "zone": { "y": 862.5, "h": 217.5 },
+      "labelY": 967
+    },
+    {
+      "id": "departures-hall",
+      "number": 2,
+      "name": "Departures hall",
+      "caption": "Check-in and bag drop",
+      "moments": ["m04"],
+      "stop": { "x": 450, "y": 757.5 },
+      "zone": { "y": 686.25, "h": 176.25 },
+      "labelY": 757
+    },
+    {
+      "id": "security",
+      "number": 3,
+      "name": "Security",
+      "caption": "Screening",
+      "moments": ["m04"],
+      "stop": { "x": 450, "y": 630 },
+      "zone": { "y": 577.5, "h": 108.75 },
+      "labelY": 622
+    },
+    {
+      "id": "airside",
+      "number": 4,
+      "name": "Airside",
+      "caption": "Shops, F&B, lounges",
+      "moments": ["m05"],
+      "stop": { "x": 450, "y": 495 },
+      "zone": { "y": 423.75, "h": 153.75 },
+      "labelY": 491
+    },
+    {
+      "id": "gate",
+      "number": 5,
+      "name": "Gate",
+      "caption": "Boarding",
+      "moments": ["m06"],
+      "stop": { "x": 486, "y": 285 },
+      "zone": { "y": 0, "h": 423.75 },
+      "labelY": 270
+    }
+  ],
+  "moments": [
+    {
+      "id": "m03",
+      "number": "03",
+      "tag": "Getting there",
+      "title": "The road to the airport",
+      "photo": null,
+      "theme": "uncertainty",
+      "touchpoints": ["D01: Touchpoint", "D02: Touchpoint", "D03: Touchpoint"],
+      "heading": "[Moment theme title]",
+      "heard": ["[Research finding: what passengers or staff told us.]", "[Research finding: keep each point to one or two lines.]", "[Research finding.]"],
+      "questions": ["How might we [opportunity question]?", "How might we [opportunity question]?"],
+      "insight": "[The insight: a single sentence on what passengers need.]",
+      "solution": {
+        "name": "[Solution name]",
+        "summary": "[One or two sentences on what the solution is and how it answers the insight.]",
+        "theme": "uncertainty",
+        "steps": [
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" }
+        ],
+        "backstage": "[What has to be true behind the scenes for this to work.]"
+      }
+    },
+    {
+      "id": "m04",
+      "number": "04",
+      "tag": "At the airport",
+      "title": "Check-in and security",
+      "photo": null,
+      "theme": "information",
+      "touchpoints": ["D04: Check-in & bag drop", "D05: Security", "A02: Deplaning"],
+      "heading": "Information & assistance",
+      "heard": [
+        "Customer-service staffing varies by terminal and conditions.",
+        "General assistance is more limited post-security.",
+        "Passengers approach staff regardless of their organisational role.",
+        "Passengers struggle to distinguish between airport and airline responsibilities.",
+        "Existing digital services could potentially answer routine questions."
+      ],
+      "questions": [
+        "How might we extend customer-service support beyond physical information desks?",
+        "How might we make common airport questions easier to resolve independently?",
+        "How might we connect passengers to the right organisation when human assistance is needed?"
+      ],
+      "insight": "Passengers need easy access to trustworthy airport information and clear routes to assistance.",
+      "solution": {
+        "name": "Connected post-security assistance",
+        "summary": "Mobile, kiosk and conversational self-service for routine questions, with clear escalation to a person and clarity on whether the airport operator or the airline owns the issue.",
+        "theme": "information",
+        "steps": [
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" }
+        ],
+        "backstage": "[What has to be true behind the scenes for this to work.]"
+      }
+    },
+    {
+      "id": "m05",
+      "number": "05",
+      "tag": "At the airport",
+      "title": "Time to spare airside",
+      "photo": null,
+      "theme": "amenity",
+      "touchpoints": ["D06: Touchpoint", "D07: Touchpoint", "D08: Touchpoint"],
+      "heading": "[Moment theme title]",
+      "heard": ["[Research finding.]", "[Research finding.]", "[Research finding.]"],
+      "questions": ["How might we [opportunity question]?", "How might we [opportunity question]?"],
+      "insight": "[The insight: a single sentence on what passengers need.]",
+      "solution": {
+        "name": "[Solution name]",
+        "summary": "[One or two sentences on what the solution is and how it answers the insight.]",
+        "theme": "amenity",
+        "steps": [
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" }
+        ],
+        "backstage": "[What has to be true behind the scenes for this to work.]"
+      }
+    },
+    {
+      "id": "m06",
+      "number": "06",
+      "tag": "At the airport",
+      "title": "Boarding the flight",
+      "photo": null,
+      "theme": "wayfinding",
+      "touchpoints": ["D09: Touchpoint", "D10: Touchpoint", "D11: Touchpoint"],
+      "heading": "[Moment theme title]",
+      "heard": ["[Research finding.]", "[Research finding.]", "[Research finding.]"],
+      "questions": ["How might we [opportunity question]?", "How might we [opportunity question]?"],
+      "insight": "[The insight: a single sentence on what passengers need.]",
+      "solution": {
+        "name": "[Solution name]",
+        "summary": "[One or two sentences on what the solution is and how it answers the insight.]",
+        "theme": "wayfinding",
+        "steps": [
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" },
+          { "title": "[Step title]", "body": "[What the passenger sees or does.]" }
+        ],
+        "backstage": "[What has to be true behind the scenes for this to work.]"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "id": "uncertainty",
+      "name": "Uncertainty to delays",
+      "color": "#f3809e",
+      "backstage": false,
+      "description": "[One line on what this theme is about and why it matters during disruption.]"
+    },
+    {
+      "id": "wayfinding",
+      "name": "Wayfinding & spatial awareness",
+      "color": "#6cbd3a",
+      "backstage": false,
+      "description": "[One line on what this theme is about and why it matters during disruption.]"
+    },
+    {
+      "id": "information",
+      "name": "Information & assistance",
+      "color": "#4ab9d3",
+      "backstage": false,
+      "description": "Passengers need easy access to trustworthy information and clear routes to the right person when they need help."
+    },
+    {
+      "id": "amenity",
+      "name": "Amenity awareness & discovery",
+      "color": "#ffc000",
+      "backstage": false,
+      "description": "[One line on what this theme is about and why it matters during disruption.]"
+    },
+    {
+      "id": "operations",
+      "name": "Operational coordination & information reliability",
+      "color": "#a2b3c9",
+      "backstage": true,
+      "description": "The enabler behind every front-stage idea: the right information, owned by the right people, at the right time."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "connected-assistance",
+      "title": "Connected post-security assistance",
+      "summary": "Self-service for routine questions, with clear escalation and clarity on who owns the issue.",
+      "theme": "information",
+      "stage": "security"
+    }
+  ],
+  "opportunities": {
+    "moments": [
+      { "stage": "ground-transport", "text": "[Moment of highest uncertainty, frustration or anxiety]" },
+      { "stage": "security", "text": "[Moment of highest uncertainty, frustration or anxiety]" },
+      { "stage": "gate", "text": "[Moment of highest uncertainty, frustration or anxiety]" }
+    ],
+    "areas": [
+      { "theme": "uncertainty", "title": "[Opportunity area]", "body": "[One line on the opportunity and the moments it addresses.]" },
+      { "theme": "wayfinding", "title": "[Opportunity area]", "body": "[One line on the opportunity and the moments it addresses.]" },
+      { "theme": "information", "title": "[Opportunity area]", "body": "[One line on the opportunity and the moments it addresses.]" },
+      { "theme": "amenity", "title": "[Opportunity area]", "body": "[One line on the opportunity and the moments it addresses.]" }
+    ]
+  }
+}
