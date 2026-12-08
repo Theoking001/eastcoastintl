@@ -67,12 +67,12 @@ export default function MomentView({ moment, onBack, onOpenMoment, onWatch }: { 
           </div>
         </div>
       </div>
-      <footer className="flex items-center justify-between border-t border-line px-[58px] py-6">
+      <footer className="grid grid-cols-[1fr_auto_1fr] items-center gap-6 border-t border-line px-[58px] py-6">
         {prev ? (
-          <button type="button" onClick={() => onOpenMoment(prev.id)} className="inline-flex h-12 items-center gap-2.5 rounded-full border border-line-strong bg-paper pl-5 pr-6 text-[17px] hover:bg-off">
+          <button type="button" onClick={() => onOpenMoment(prev.id)} className="inline-flex h-12 items-center gap-2.5 justify-self-start rounded-full border border-line-strong bg-paper pl-5 pr-6 text-[17px] hover:bg-off">
             <ArrowLeft /> {prev.number}&nbsp; {prev.title}
           </button>
-        ) : <span className="w-48" />}
+        ) : <span aria-hidden />}
         <div className="flex flex-col items-center gap-2">
           <ol className="flex items-center">
             {moments.map((m, k) => (
@@ -95,10 +95,10 @@ export default function MomentView({ moment, onBack, onOpenMoment, onWatch }: { 
           <span className="caps text-subtle" style={{ fontSize: 10 }}>Moment {i + 1} of {moments.length}</span>
         </div>
         {next ? (
-          <button type="button" onClick={() => onOpenMoment(next.id)} className="inline-flex h-12 items-center gap-2.5 rounded-full bg-ink pl-6 pr-5 text-[17px] text-paper hover:bg-[#0a2438]">
+          <button type="button" onClick={() => onOpenMoment(next.id)} className="inline-flex h-12 items-center gap-2.5 justify-self-end rounded-full bg-ink pl-6 pr-5 text-[17px] text-paper hover:bg-[#0a2438]">
             {next.number}&nbsp; {next.title} <ArrowRight />
           </button>
-        ) : <span className="w-48" />}
+        ) : <span aria-hidden />}
       </footer>
     </div>
   );
