@@ -19,7 +19,7 @@ export default function Challenge() {
             >
               <p className={`caps ${c.dark ? "text-white/70" : "text-subtle"}`}>{c.eyebrow}</p>
               <h2 className="text-[40px] leading-[1.1] tracking-[-0.02em]">{c.title}</h2>
-              <p className={`text-[17px] leading-[1.5] ${c.dark ? "text-white/80" : "text-muted"}`}>{c.body}</p>
+              <p className={`font-serif text-[17px] leading-[1.5] ${c.dark ? "text-white/80" : "text-muted"}`}>{c.body}</p>
             </section>
           ))}
         </div>

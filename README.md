@@ -21,28 +21,28 @@ Open http://localhost:3000. Use the left/right arrow keys to walk through the st
 | `lib/journey.ts` | Types and helpers for the content. |
 | `lib/nav.ts` | The presenting route ("story mode") used by Previous/Next and the arrow keys, and the header sections. |
 | `components/JourneyMap.tsx` | Interactive map: zones, route, stops, stage labels, the animated traveller and the theme-lens line, drawn over `public/map/journey-map-base.svg`. |
-| `components/JourneyRail.tsx` | The collapsed 96px rail shown when the map is hidden. |
-| `components/JourneyShell.tsx` | Layout for `/journey/*`: keeps the map mounted so the traveller animates between stages, and remembers hide/show. |
+| `components/JourneyRail.tsx` | The collapsed 88px rail shown when the map is hidden; stops sit at the same heights as the map's stage labels. |
+| `components/lightbox/` | The journey lightbox opened from Two journeys: map/rail, filterable timeline, idea card and full-bleed concept film. |
 | `app/` | Screens (routes below). |
 
 ### Routes
 
 | Route | Screen |
 | --- | --- |
-| `/` | Cover |
+| `/` | Cover (photo panel: add the licensed image at `public/cover.jpg`) |
 | `/challenge` | The challenge |
-| `/journeys` | Two journeys (arrivals locked) |
-| `/themes`, `/themes/[id]` | Themes overview and theme lens |
-| `/journey/[stage]` | Stage, with its moment cards |
-| `/journey/[stage]/[moment]` | Moment detail: what we heard, questions, insight → solution |
-| `/journey/[stage]/[moment]/solution` | Solution concept |
+| `/journeys` | Two journeys. "Explore the journey" opens the lightbox (`/journeys?explore=1`, optionally `&stage=security`) |
+| `/themes`, `/themes/[id]` | Five themes, and a theme lens for each of the four passenger themes |
 | `/opportunities` | Moments that matter and opportunity areas |
 
-Story order: cover → challenge → journeys → themes → ground transport → departures hall → security → airside → gate → opportunities. Moment detail and solution open from a card; Next from a solution carries on to the following stage.
+Inside the lightbox: click a map zone (or rail stop) to scroll the timeline to that stage; filter by theme or stage; open a card for the idea card (research + suggested solution, with a pager); "Watch the solution" plays the concept film full-bleed with chapters. Hide/show the map, expand to full screen, Escape or × to close.
+
+Story order (Previous/Next and arrow keys): cover → challenge → two journeys → themes → opportunities.
 
 ## Editing content
 
-- **Add a moment**: add it to `moments` and list its `id` in the stage's `moments`.
+- **Add a moment**: add it to `moments` with its `stage` and `themes`. Numbering and the pager follow the order in the file; `"placeholder": true` shows a card without opening it.
+- **Concept films**: put the file in `public/films/` and set `solution.video` (e.g. `"/films/m02.mp4"`), plus `duration` and `chapters`.
 - **Add an idea**: add it to `ideas` with a `theme` and `stage`. Counts on the themes overview and the theme-lens map update automatically.
 - **Photos**: export each moment photo from Figma into `public/moments/` and set `"photo": "/moments/m03.jpg"`. Until then a placeholder shows.
 - **Map artwork**: `public/map/journey-map-base.svg` is exported from the "Journey map" frame in Figma with the interactive layers removed. Stop and zone positions in `journey.json` use the same 750 × 1080 coordinates.

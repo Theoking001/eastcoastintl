@@ -9,6 +9,7 @@
  * Until then the stacks fall back to Aptos, then Arial, as the design system specifies.
  */
 /*
+@font-face { font-family: "Orbikular"; src: url("/fonts/Orbikular-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Aeonik Pro"; src: url("/fonts/AeonikPro-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Aeonik Pro"; src: url("/fonts/AeonikPro-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Aeonik Fono"; src: url("/fonts/AeonikFono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -34,7 +35,9 @@
   --theme-amenity: #ffc000;
   --theme-operations: #a2b3c9;
 
+  /* Aeonik Pro: headings, display and interface. Orbikular: body copy. Aeonik Fono: labels. */
   --font-display: "Aeonik Pro", "Aptos", "Arial", sans-serif;
+  --font-body: "Orbikular", "Aptos", "Georgia", serif;
   --font-label: "Aeonik Fono", "Aptos", "Menlo", monospace;
 
   --shadow-md: 0 8px 24px rgba(0, 23, 45, 0.1);
@@ -53,7 +56,9 @@
   --color-line: var(--pa-line);
   --color-line-strong: var(--pa-line-strong);
   --font-sans: var(--font-display);
+  --font-serif: var(--font-body);
   --font-mono: var(--font-label);
+  --color-accent: var(--pa-red-hover);
   --shadow-card: var(--shadow-md);
 }
 

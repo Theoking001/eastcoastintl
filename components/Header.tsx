@@ -6,13 +6,13 @@ import PaLogo from "@/components/PaLogo";
 import { journey } from "@/lib/journey";
 import { getSection, type Section } from "@/lib/nav";
 
-const SECTIONS: { label: Exclude<Section, null>; href: string }[] = [
+const SEGMENTS: { label: Exclude<Section, null>; href: string }[] = [
   { label: "Overview", href: "/challenge" },
-  { label: "Journeys", href: "/journeys" },
   { label: "Themes", href: "/themes" },
-  { label: "Opportunities", href: "/opportunities" },
+  { label: "Journeys", href: "/journeys" },
 ];
 
+/** Title left, segmented control centred in the bar (independent of title and logo widths), logo right. */
 export default function Header() {
   const active = getSection(usePathname());
   return (
@@ -20,15 +20,18 @@ export default function Header() {
       <Link href="/" className="text-[28px] tracking-[-0.025em] text-ink">
         {journey.meta.title}
       </Link>
-      <nav aria-label="Sections" className="flex items-center gap-1.5">
-        {SECTIONS.map((s) => {
+      <nav
+        aria-label="Sections"
+        className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 rounded-full border border-line bg-off p-1"
+      >
+        {SEGMENTS.map((s) => {
           const on = s.label === active;
           return (
             <Link
               key={s.label}
               href={s.href}
               aria-current={on ? "page" : undefined}
-              className={`rounded-full px-[18px] py-[9px] text-base transition-colors ${
+              className={`flex h-10 w-[132px] items-center justify-center rounded-full text-base transition-colors ${
                 on ? "bg-ink text-paper" : "text-muted hover:text-ink"
               }`}
             >

@@ -1,6 +1,6 @@
 import Header from "@/components/Header";
 import StoryNav from "@/components/StoryNav";
-import ThemeTag from "@/components/ThemeTag";
+import ThemePill from "@/components/ThemePill";
 import { getStage, journey } from "@/lib/journey";
 
 export default function Opportunities() {
@@ -8,12 +8,12 @@ export default function Opportunities() {
   return (
     <div className="flex min-h-screen flex-col bg-paper">
       <Header />
-      <main className="flex flex-1 flex-col px-[120px] pb-12 pt-16">
+      <main className="flex flex-1 flex-col px-[120px] pb-9 pt-16">
         <p className="caps text-red" style={{ fontSize: 13 }}>
           Opportunities
         </p>
         <h1 className="mt-3 text-[clamp(44px,4.5vw,72px)] leading-[1.02] tracking-[-0.025em]">Where better design matters most</h1>
-        <p className="mt-6 max-w-[1000px] text-[22px] leading-[1.5] text-muted">
+        <p className="mt-6 max-w-[1000px] font-serif text-[22px] leading-[1.5] text-muted">
           The moments of highest uncertainty in the delayed departure journey, and the opportunity areas that respond to them.
         </p>
 
@@ -39,7 +39,7 @@ export default function Opportunities() {
             <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
               {areas.map((a, i) => (
                 <article key={i} className="flex flex-col gap-2.5 rounded-xl border border-line bg-wash p-6">
-                  <ThemeTag themeId={a.theme} boxed={false} />
+                  <div><ThemePill id={a.theme} /></div>
                   <h3 className="text-2xl tracking-[-0.015em]">{a.title}</h3>
                   <p className="text-base leading-[1.5] text-muted">{a.body}</p>
                 </article>
